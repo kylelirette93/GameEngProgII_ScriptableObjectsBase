@@ -7,10 +7,9 @@ public class ItemDisplay : MonoBehaviour
     public TextMeshProUGUI itemNameText;
     public Image itemIcon;
 
-    public void DisplayItem(string name, Sprite icon)
+    public void DisplayItem(ItemData itemData)
     {
-        itemNameText.text = name;
-        itemIcon.sprite = icon;
-        //fdsfesdfds
+        itemNameText.text = itemData.itemName;
+        itemIcon.sprite = itemData.itemIcon;
     }
 }
